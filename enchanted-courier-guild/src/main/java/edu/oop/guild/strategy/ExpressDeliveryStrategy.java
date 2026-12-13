@@ -1,7 +1,5 @@
 package edu.oop.guild.strategy;
 
-import java.util.Objects;
-
 import edu.oop.guild.model.DeliveryRequest;
 
 public class ExpressDeliveryStrategy implements DeliveryCostStrategy {
@@ -12,7 +10,8 @@ public class ExpressDeliveryStrategy implements DeliveryCostStrategy {
 
     @Override
     public int estimateCoins(DeliveryRequest request) {
-        Objects.requireNonNull(request, "request cannot be null");
+    	if(request == null)
+			throw new NullPointerException("request cannot be null");
 
         int price = BASE_FEE + request.getWeightKg() * COST_PER_KILOGRAM + request.getDistanceLeagues() * COST_PER_LEAGUE;
 

@@ -1,7 +1,5 @@
 package edu.oop.guild.strategy;
 
-import java.util.Objects;
-
 import edu.oop.guild.model.DeliveryRequest;
 
 public class CarefulDeliveryStrategy implements DeliveryCostStrategy {
@@ -10,7 +8,8 @@ public class CarefulDeliveryStrategy implements DeliveryCostStrategy {
 
     @Override
     public int estimateCoins(DeliveryRequest request) {
-        Objects.requireNonNull(request, "request cannot be null");
+    	if(request == null)
+			throw new NullPointerException("request cannot be null");
 
         int packageHandlingFee = switch (request.getPackageType()) {
             case FOOD -> 18;
