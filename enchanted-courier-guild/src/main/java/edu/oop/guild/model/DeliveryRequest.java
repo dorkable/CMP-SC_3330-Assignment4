@@ -9,13 +9,13 @@ public class DeliveryRequest {
 	
 	public DeliveryRequest(PackageType packageType, int weightKg, int distanceLeagues, RealmType destinationRealm, boolean fragile){
 		//TODO: Recheck the constraints against the tests
-		if(packageType.equals(null))
+		if(packageType == null)
 			throw new NullPointerException("packageType cannot be null");
 		if(weightKg <= 0)
 			throw new IllegalArgumentException("weightKg must be greater than 0");
 		if(distanceLeagues <= 0)
 			throw new IllegalArgumentException("distanceLeagues must be greater than 0");
-		if(destinationRealm.equals(null))
+		if(destinationRealm == null)
 			throw new NullPointerException("destinationRealm cannot be null");
 		
 		this.packageType = packageType;

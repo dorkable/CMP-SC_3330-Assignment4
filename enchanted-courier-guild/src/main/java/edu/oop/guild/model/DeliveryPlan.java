@@ -2,18 +2,18 @@ package edu.oop.guild.model;
 import edu.oop.guild.creature.*;
 
 public class DeliveryPlan {
-    private DeliveryRequest request;
-    private Creature courier;
-    private String sealedLabel;
-    private int priceInCoins;
+    private final DeliveryRequest request;
+    private final Creature courier;
+    private final String sealedLabel;
+    private final int priceInCoins;
 		    
 	public DeliveryPlan(DeliveryRequest request, Creature courier, String sealedLabel, int priceInCoins){
-		if(request.equals(null))
+		if(request == null)
 			throw new NullPointerException("request cannot be null");
-		if(courier.equals(null))
-			throw new NullPointerException("request cannot be null");
+		if(courier == null)
+			throw new NullPointerException("courier cannot be null");
 		if(sealedLabel == null)
-			throw new NullPointerException("request cannot be null");
+			throw new NullPointerException("sealedLabel cannot be null");
 		if(priceInCoins < 0)
 			throw new IllegalArgumentException("priceInCoins cannot be negative");
 		
