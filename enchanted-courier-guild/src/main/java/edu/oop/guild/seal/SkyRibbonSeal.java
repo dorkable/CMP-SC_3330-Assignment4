@@ -1,12 +1,12 @@
 package edu.oop.guild.seal;
 
+import java.util.Objects;
+
 public class SkyRibbonSeal implements PackageSeal{
 
 	@Override
 	public String apply(String name) {
-		if (name == null) {
-			throw new NullPointerException();
-		}
+		Objects.requireNonNull(name, "name of package must not be null");
 		return ("☁ " + name + " ☁");
 	}
 
