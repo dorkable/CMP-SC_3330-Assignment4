@@ -1,5 +1,6 @@
 package edu.oop.guild.strategy;
+import edu.oop.guild.model.DeliveryRequest;
 
-public class DeliveryCostStrategy {
-
+public interface DeliveryCostStrategy {
+  int estimateCoins(DeliveryRequest request);
 }
