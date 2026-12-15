@@ -11,11 +11,8 @@ public class RealmFactoryProvider {
         
         	case SKY: 
         		return new SkyRealmFactory();
-        	case UNDERGROUND: 
-        		return new UndergroundRealmFactory();
-        		
         	default: 
-        		throw new IllegalStateException("Realm does not have registered Factory: " + realmType);	
+        		return new UndergroundRealmFactory();
         }
     }
 }
