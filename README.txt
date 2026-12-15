@@ -6,3 +6,5 @@ Group: Gavin Yeon, Brooks Sonethongkham, Dimitri Nguyen
 Github Link: https://github.com/dorkable/CMP-SC_3330-Assignment4/
 
 IDE used: Eclipse IDE
+
+AI was not used in the making of this assignment
